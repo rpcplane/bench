@@ -1,0 +1,6 @@
+# Proxy logs can contain the provider URL (incl. API key) — never commit them.
+results/*.log
+
+target/
+.DS_Store
+*.tmp
